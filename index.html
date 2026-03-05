@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store</title>
+</head>
+<body>
+
+    <h1>Simple Book Store</h1>
+
+    <select id="categoryFilter" onchange="filterBooks()">
+        <option value="all">All Categories</option>
+        <option value="fiction">Fiction</option> 
+        <option value="education">Education</option>
+        <option value="science">Science</option>
+        
+    </select>
+
+    <div id="bookContainer"></div><br><br>
+
+    <button onclick="logoutBtn" id="logoutBtn">Logout</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body> 
+</html>

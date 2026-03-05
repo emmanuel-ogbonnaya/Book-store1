@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login system</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<div id="container" class="container">
+    <div class="login-form" id="loginForm">
+        <h1>LOGIN</h1>
+        <form class="loginform">
+            <input type="email" type="number" id="loginEmail" placeholder="Email/Number" required>
+            <input type="password" id="loginPass" placeholder="Password" required>
+        </form>
+        <p><input type="checkbox"> Remeber Me</p>
+        <button type="submit" onclick="login()">Login</button>
+        <p>Don't have an account? <span id="showSignup" class="link">Register</span></p>
+        <p id="loginError" class="error"></p>
+    </div>
+
+    <div class="register" id="registerForm">
+        <h1>REGISTER</h1>
+        <p>Register now - Completely free</p>
+        <form>
+            <input type="text" id="registerName" placeholder="First name" required>
+            <input type="text" id="registerName2" placeholder="Last name" required>
+            <input type="text" id="registerUser" placeholder="Username" required>
+            <input type="email" id="registerEmail" placeholder="Email Address" required>
+            <input type="password" id="registerPassword" placeholder="Password" required>
+        </form>
+        <button type="submit" onclick="register()">Register</button>
+        <p>Alredy have an account? <span id="showLogin" class="link">Login</span></p>
+        <p id="registerError" class="error"></p>
+    </div>
+
+    <div id="dashboard" class="hidden">
+        <h1>Welcome</h1>
+        <p id="userEmail"></p>
+        <button onclick="logoutBtn" id="logoutBtn">Logout</button>
+    </div>
+</div>  
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+    font-family: ;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+h1 {
+    text-align: center;
+}
+.loginform {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.loginform input {
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 7px;
+}
+.register {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    cursor: pointer
+}
+.register input {
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 7px;
+}
